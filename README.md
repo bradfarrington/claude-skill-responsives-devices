@@ -10,11 +10,12 @@ Marketplace name: **`digicraft`**
 In Claude Code (CLI or VS Code extension):
 
 ```
-/plugin marketplace add bradfarrington/claude-plugins
+/plugin marketplace add bradfarrington/claude-skill-responsives-devices
 /plugin install responsive-breakpoints@digicraft
 ```
 
-Update later with `/plugin marketplace update digicraft`.
+This plugin omits a pinned `version`, so it tracks the latest commit — pull your
+newest edits on any machine with `/plugin marketplace update digicraft`.
 
 ## Plugins
 
@@ -25,7 +26,7 @@ Update later with `/plugin marketplace update digicraft`.
 ## Repo layout
 
 ```
-claude-plugins/
+claude-skill-responsives-devices/
 ├── .claude-plugin/
 │   └── marketplace.json                     # the marketplace catalogue
 └── plugins/

@@ -2,14 +2,13 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "responsive-breakpoints",
   "displayName": "Responsive Breakpoints",
-  "version": "1.0.0",
   "description": "Device-tested phone/tablet/desktop responsive breakpoint system + real device widths and rules to design and review web layouts against.",
   "author": {
     "name": "Brad Farrington",
     "email": "brad@thedigicraft.co.uk"
   },
-  "homepage": "https://github.com/bradfarrington/claude-plugins",
-  "repository": "https://github.com/bradfarrington/claude-plugins",
+  "homepage": "https://github.com/bradfarrington/claude-skill-responsives-devices",
+  "repository": "https://github.com/bradfarrington/claude-skill-responsives-devices",
   "license": "MIT",
   "keywords": ["responsive", "breakpoints", "css", "media-queries", "design", "mobile-first"]
 }
